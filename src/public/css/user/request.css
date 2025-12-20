@@ -1,0 +1,122 @@
+body {
+    background-color: #F2F2F7 !important;
+}
+
+.request-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 32px;
+    border-left: 5px solid #000;
+    padding-left: 12px;
+}
+
+.request-tab-row {
+    width: 100%;
+    border-bottom: 2px solid #CFCFCF;
+    margin-bottom: 16px;
+}
+
+.request-tab-header {
+    display: flex;
+    justify-content: flex-start;
+    gap: 80px;
+    padding-bottom: 6px;
+    padding-left: 50px;
+}
+
+.request-tab-label {
+    color: #777;
+    font-weight: bold;
+    cursor: pointer;
+    padding-bottom: 6px;
+}
+
+.request-tab-label.active {
+    color: #000 !important;
+    font-weight: 700 !important;
+}
+
+.request-table {
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+.request-table th {
+    background: #fff;
+    padding: 18px;
+    border-bottom: 3px solid #CFCFCF;
+    font-size: 15px;
+}
+
+.request-table td {
+    padding: 16px;
+    border-bottom: 1px solid #E5E5E5;
+    font-size: 15px;
+}
+
+.detail-link {
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+}
+
+.detail-link:hover {
+    text-decoration: underline;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: table-row-group;
+}
+
+.empty-text {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

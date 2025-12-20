@@ -1,0 +1,94 @@
+body {
+    background-color: #F8F8F8;
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.staff-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 40px auto 24px auto;
+    border-left: 4px solid #000;
+    padding-left: 12px;
+    width: 1000px;
+}
+
+.staff-list-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.staff-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.staff-table thead th {
+    background-color: #ffffff;
+    font-weight: 600;
+    text-align: center;
+    padding: 16px 0;
+    border-bottom: 2px solid #D9D9D9;
+}
+
+.staff-table td {
+    padding: 16px 0;
+    border-bottom: 2px solid #D9D9D9;
+    text-align: center;
+}
+
+.staff-table th,
+.staff-table td {
+    width: 33.33%;
+}
+
+.detail-link {
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.detail-link:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

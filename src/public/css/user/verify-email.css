@@ -1,0 +1,85 @@
+.verify-container {
+    max-width: 600px;
+    margin: 200px auto 100px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.verify-message {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.verify-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.btn-primary {
+    background-color: #dcdcdc;
+    color: #000;
+    border: 2px solid #000;
+    padding: 14px 40px;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #c0c0c0;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #007bff;
+    font-size: 14px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.btn-secondary:hover {
+    opacity: 0.8;
+    text-decoration: none;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

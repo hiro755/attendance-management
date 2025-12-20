@@ -1,0 +1,142 @@
+.attendance-wrapper {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.attendance-date {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    color: #000;
+}
+
+.attendance-date-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px 24px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.attendance-date-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.date-nav-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    background: none;
+    border: none;
+    padding: 0;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.date-center {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+
+.calendar-icon {
+    font-size: 20px;
+    color: #000;
+    display: inline-block;
+}
+
+.month-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+}
+
+.date-center input[type="month"] {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+
+.attendance-table-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    margin-top: 24px;
+    overflow-x: auto;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.attendance-table th,
+.attendance-table td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.attendance-table th {
+    background-color: #fff;
+    font-weight: bold;
+}
+
+.attendance-table td {
+    font-size: 18px;
+}
+
+.attendance-detail-text {
+    color: #000;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

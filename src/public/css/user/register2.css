@@ -1,0 +1,128 @@
+body {
+    background-color: #fff;
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.user-navbar {
+    background-color: #000;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.user-navbar-logo img {
+    height: 40px;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.register-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.register-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 46px;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #444;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.error-msg {
+    color: #D60000;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.form-group-last {
+    margin-bottom: 56px !important;
+}
+
+.register-btn {
+    width: 100%;
+    height: 48px;
+    background-color: #000;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.register-btn:hover {
+    opacity: 0.85;
+}
+
+.register-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register-link a {
+    color: #0000EE;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

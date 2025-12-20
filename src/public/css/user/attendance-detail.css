@@ -1,0 +1,253 @@
+body {
+    background-color: #F8F8F8 !important;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
+.attendance-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.attendance-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    border-left: 4px solid #000;
+    align-self: flex-start;
+    padding-left: 12px;
+}
+
+.attendance-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 32px 100px;
+    border: 1px solid #D9D9D9;
+    width: 100%;
+    max-width: 1500px;
+}
+
+.attendance-row {
+    display: flex;
+    padding: 16px 0;
+    position: relative;
+}
+
+.attendance-row:not(:last-of-type)::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -100px;
+    width: calc(100% + 200px);
+    height: 1px;
+    background-color: #D9D9D9;
+}
+
+.row-content {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+
+.label {
+    width: 160px;
+    font-weight: bold;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+.value {
+    flex: 1;
+    margin-right: 140px !important;
+}
+
+.attendance-row:first-of-type .plain-text.bold {
+    justify-content: flex-start !important;
+    text-align: left !important;
+    padding-left: 0 !important;
+    width: auto !important;
+}
+
+.date-flex {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 100px;
+    width: 100%;
+}
+
+.date-flex .date-wrapper:first-child {
+    margin-right: 25px;
+    /* 2025年を左寄せ */
+}
+
+.date-flex .date-wrapper:last-child {
+    margin-left: 25px;
+    /* 12月1日を右寄せ */
+}
+
+.date-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.date-flex .plain-text.bold {
+    justify-content: center;
+    text-align: center;
+    width: 100px;
+}
+
+.plain-text.bold {
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.value {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.tilde {
+    font-size: 18px;
+}
+
+.text-box {
+    width: 120px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px 12px;
+    background: #fff;
+}
+
+.text-box input {
+    width: 100%;
+    height: 40px;
+    border: none;
+    text-align: center;
+    background: transparent;
+    font-size: 14px;
+    outline: none;
+}
+
+.readonly-box {
+    width: 120px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: none;
+    font-size: 14px;
+}
+
+.note-row .value {
+    width: 300px;
+    width: calc(100% - 140px);
+}
+
+.text-area {
+    width: 100%;
+    height: 90px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.note-row .plain-text {
+    height: auto !important;
+    display: block !important;
+    text-align: left !important;
+}
+
+.submit-button-outside {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 1500px;
+    margin: 20px auto 0 auto;
+    padding-right: 0;
+}
+
+.btn-modify {
+    background: #000;
+    color: #fff;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.pending-message {
+    position: absolute;
+    right: 0;
+    bottom: 80px;
+    font-weight: bold;
+    color: red;
+    font-size: 14px;
+    text-align: right;
+    width: 100%;
+    padding-right: 200px;
+}
+
+.readonly-box,
+.note-row .plain-text {
+    font-weight: bold;
+    color: #000;
+    font-size: 18px;
+}
+
+@media screen and (min-width: 1400px) and (max-width: 1540px) {
+    .attendance-card {
+        padding: 32px 70px;
+        max-width: 1200px;
+    }
+
+    .submit-button-outside {
+        max-width: 1200px;
+        padding-right: 70px;
+    }
+
+    .label {
+        width: 140px;
+    }
+
+    .text-box,
+    .readonly-box {
+        width: 100px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 850px) {
+    .attendance-card {
+        padding: 24px 40px;
+        max-width: 700px;
+    }
+
+    .submit-button-outside {
+        max-width: 700px;
+        padding-right: 40px;
+    }
+
+    .label {
+        width: 120px;
+    }
+
+    .text-box,
+    .readonly-box {
+        width: 90px;
+    }
+
+    .date-flex {
+        gap: 40px;
+    }
+}

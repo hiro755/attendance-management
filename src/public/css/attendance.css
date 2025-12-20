@@ -1,0 +1,173 @@
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.attendance-wrapper {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.attendance-date {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    color: #000;
+}
+
+.attendance-date-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px 24px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.attendance-date-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.date-nav-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    background: none;
+    border: none;
+    padding: 0;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.date-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+}
+
+.date-center input[type="date"] {
+    border: none !important;
+    background: transparent !important;
+    font-size: 20px !important;
+    font-weight: bold !important;
+    color: #000000 !important;
+    padding: 4px 8px !important;
+    cursor: pointer !important;
+}
+
+.date-center input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0;
+    display: none;
+    pointer-events: none;
+}
+
+.calendar-icon {
+    font-size: 20px;
+    color: #000;
+}
+
+.attendance-table-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    margin-top: 24px;
+    overflow-x: auto;
+}
+
+.attendance-table {
+    width: 100%;
+    min-width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.attendance-table th,
+.attendance-table td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+.attendance-table th {
+    background-color: #fff;
+    font-weight: bold;
+    border-top: none;
+}
+
+.attendance-table td {
+    font-size: 18px;
+}
+
+.attendance-detail-text {
+    color: #000000 !important;
+    font-weight: bold !important;
+    font-size: 14px !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+}
+
+.attendance-detail-text:hover {
+    color: #222 !important;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .attendance-wrapper {
+        padding: 0 24px;
+    }
+
+    .attendance-date {
+        font-size: 22px;
+    }
+
+    .attendance-date-card {
+        padding: 12px 20px;
+    }
+
+    .date-center input[type="date"] {
+        font-size: 18px !important;
+    }
+
+    .attendance-table td {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .attendance-wrapper {
+        max-width: 980px;
+        padding: 0 32px;
+    }
+
+    .attendance-date {
+        font-size: 26px;
+    }
+
+    .attendance-table th,
+    .attendance-table td {
+        font-size: 17px;
+    }
+
+    .attendance-date-card {
+        padding: 20px 32px;
+    }
+}

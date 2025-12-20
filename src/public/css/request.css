@@ -1,0 +1,144 @@
+body {
+    background-color: #f5f5f5;
+}
+
+.request-wrapper {
+    padding: 60px 20px;
+    max-width: 1080px;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    border-left: 5px solid #333;
+    padding-left: 12px;
+}
+
+.request-tab-header {
+    display: flex;
+    gap: 40px;
+    padding-left: 10px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.request-tab-label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.request-tab-label.active {
+    color: #000;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+.request-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 20px;
+    table-layout: fixed;
+}
+
+.request-table thead tr:first-child th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.request-table thead tr:first-child th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.request-table tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 8px;
+}
+
+.request-table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 8px;
+}
+
+.request-table th,
+.request-table td {
+    padding: 16px 18px;
+    font-size: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.request-table thead tr {
+    border-bottom: 3px solid #333;
+}
+
+.request-table th {
+    background-color: #fff;
+    font-weight: bold;
+    color: #333;
+}
+
+.detail-link {
+    color: #000;
+    text-decoration: none;
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.detail-link:hover {
+    text-decoration: underline;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: table-row-group;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

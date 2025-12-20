@@ -1,0 +1,238 @@
+body {
+    background-color: #F8F8F8 !important;
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
+.attendance-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.attendance-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    border-left: 4px solid #000;
+    align-self: flex-start;
+    padding-left: 12px;
+}
+
+.attendance-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 32px 100px;
+    border: 1px solid #D9D9D9;
+    width: 100%;
+    max-width: 1500px;
+}
+
+.attendance-row {
+    display: flex;
+    align-items: flex-start;
+    padding: 8px 0;
+    position: relative;
+}
+
+.attendance-row:not(:last-of-type)::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -100px;
+    right: -100px;
+    height: 1px;
+    background-color: #D9D9D9;
+}
+
+.row-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.label {
+    width: 160px;
+    font-weight: bold;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+.value {
+    width: 340px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-right: 100px;
+}
+
+.plain-text {
+    width: 150px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.plain-text.bold {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.text-box {
+    width: 120px;
+    height: 40px;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    outline: none;
+    text-align: center;
+}
+
+.date-flex {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 80px;
+    width: 100%;
+}
+
+.date-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.date-flex .plain-text.bold {
+    justify-content: center;
+    text-align: center;
+    width: 100px;
+}
+
+.date-flex .date-wrapper:first-child {
+    margin-right: 25px;
+}
+
+.date-flex .date-wrapper:last-child {
+    margin-left: 25px;
+}
+
+.submit-button {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-top: 8px;
+    padding-right: 16px;
+}
+
+.btn-modify {
+    background: #000;
+    color: #fff;
+    padding: 12px 32px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 4px;
+    display: block;
+    text-align: left;
+    width: 100%;
+    line-height: 1.4;
+}
+
+.attendance-row.note-row {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.attendance-row.note-row .row-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.attendance-row.note-row .value {
+    width: 298px;
+    display: block;
+    flex: none;
+}
+
+.text-box.note {
+    width: 100%;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+    background: #fff;
+    display: block;
+    margin-bottom: 0 !important;
+}
+
+.text-box.note textarea {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    resize: none;
+    outline: none;
+    font-family: 'Noto Sans JP';
+    font-size: 14px;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.4;
+    box-sizing: border-box;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

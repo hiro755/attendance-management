@@ -1,0 +1,122 @@
+body {
+    background-color: #fff !important;
+    font-family: 'Noto Sans JP', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-navbar {
+    background-color: #000;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.admin-navbar-logo img {
+    height: 40px;
+}
+
+.page-wrapper {
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background-color: #fff !important;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 600px;
+    margin: 120px auto 0 auto;
+    text-align: center;
+}
+
+.login-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 36px;
+    color: #000;
+    text-align: center;
+}
+
+.login-form label {
+    font-size: 15px;
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: block;
+    text-align: left;
+    letter-spacing: 0.02em;
+}
+
+.login-form input.form-control {
+    width: 100%;
+    height: 56px;
+    border: 1.5px solid #000;
+    border-radius: 4px;
+    padding: 0 14px;
+    margin-bottom: 32px;
+    box-sizing: border-box;
+    background-color: #fff;
+    box-shadow: none;
+    font-size: 16px;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    height: 56px;
+    margin-top: 80px;
+    background-color: #000;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.btn-submit:hover {
+    opacity: 0.8;
+}
+
+.text-danger {
+    font-size: 14px;
+    color: red;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,96 @@
+.navbar {
+    background-color: #000;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.navbar .navbar-brand {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .navbar-brand img {
+    height: 32px;
+}
+
+.navbar .d-flex {
+    position: absolute;
+    right: 24px;
+}
+
+.admin-navbar {
+    background-color: #000;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    width: 100%;
+}
+
+.admin-navbar-logo img {
+    height: 30px;
+}
+
+.admin-nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.admin-nav a,
+.admin-nav button {
+    color: #fff;
+    font-weight: 500;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.admin-nav a:hover,
+.admin-nav button:hover {
+    text-decoration: underline;
+}
+
+.admin-nav form {
+    display: inline;
+    margin: 0;
+    padding: 0;
+}
+
+@media (min-width: 768px) and (max-width: 850px) {
+    .login-wrapper {
+        padding: 0 40px;
+    }
+
+    .login-title {
+        font-size: 28px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 54px;
+        font-size: 15px;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1540px) {
+    .login-wrapper {
+        max-width: 640px;
+    }
+
+    .login-title {
+        font-size: 34px;
+    }
+
+    .login-form input.form-control,
+    .btn-submit {
+        height: 58px;
+        font-size: 17px;
+    }
+}
